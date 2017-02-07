@@ -4,7 +4,7 @@ jsonp+Ajax实现文件上传（服务端设置跨域访问）
 
       function submitFile(data, callback) {
            $.ajax({
-                   url: "//money." + ule + "/lendvps/yzs/uploadImg.do",
+                   url: url,
                    type: "post",
                    xhrFields: {                        //需要获取cookie中的参数时需加此凭证，否则无法获取cookie
                          withCredentials: true
